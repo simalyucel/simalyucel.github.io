@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Şimal Yücel | Portfolio</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts (Inter & Fira Code) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['Fira Code', 'monospace'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<!-- Arka planı şık, yumuşak bir pembe (pink-50) yaptık. Yazılar ise okunabilirlik için koyu gri/lacivert (slate-900/800) -->
+<body class="bg-[#fdf2f8] text-slate-800 min-h-screen selection:bg-pink-300 selection:text-pink-900">
+
+    <!-- Header / Navbar -->
+    <header class="fixed top-0 left-0 w-full bg-[#fdf2f8]/90 backdrop-blur-md z-50 border-b border-pink-100">
+        <div class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
+            <a href="#" class="font-mono text-pink-600 font-bold tracking-wider text-sm hover:text-pink-700 transition-colors">&lt;simal.yucel /&gt;</a>
+            <nav class="flex gap-6 text-sm font-semibold text-slate-600">
+                <a href="#about" class="hover:text-pink-600 transition-colors">About</a>
+                <a href="#experience" class="hover:text-pink-600 transition-colors">Experience</a>
+                <a href="#projects" class="hover:text-pink-600 transition-colors">Projects</a>
+                <a href="#blog" class="hover:text-pink-600 transition-colors">Blog</a>
+                <a href="#contact" class="hover:text-pink-600 transition-colors">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="max-w-5xl mx-auto px-6 pt-32 pb-20 space-y-32">
+
+        <!-- Hero Section -->
+        <section class="space-y-6 max-w-3xl">
+            <p class="font-mono text-pink-600 font-semibold text-sm">Hi, my name is</p>
+            <h1 class="text-5xl md:text-6xl font-extrabold text-slate-950 tracking-tight">
+                Şimal Yücel.
+            </h1>
+            <h2 class="text-3xl md:text-4xl font-bold text-pink-700">
+                Building fair, ethical, and trustworthy AI.
+            </h2>
+            <p class="text-slate-600 leading-relaxed text-lg">
+                I am an AI Master's student at the <span class="text-pink-600 font-semibold">University of Bologna</span> and a Computer Science Engineer with a unique background in Philosophy. I specialize in Python-based machine learning, with a core focus on <span class="text-slate-900 font-semibold">Algorithmic Fairness, Bias Evaluation, and Trustworthy AI</span>.
+            </p>
+            <div class="flex gap-4 pt-4">
+                <a href="#projects" class="px-6 py-3 bg-pink-600 hover:bg-pink-700 text-white rounded font-mono text-sm tracking-wide transition-all shadow-md shadow-pink-200">
+                    View My Work
+                </a>
+                <a href="https://github.com/simalyucel" target="_blank" class="px-6 py-3 bg-slate-800 hover:bg-slate-900 text-white rounded font-mono text-sm tracking-wide transition-all">
+                    GitHub Profile
+                </a>
+                <!-- CV İndirme Butonu -->
+                <a href="simal_yucel_cv.pdf" target="_blank" class="px-6 py-3 border border-pink-500 text-pink-600 hover:bg-pink-100 rounded font-mono text-sm tracking-wide transition-all shadow-sm">
+                    Download CV 📄
+                </a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="space-y-8 scroll-mt-24">
+            <div class="flex items-center gap-4">
+                <h2 class="text-2xl font-bold text-slate-950">01. About Me</h2>
+                <div class="h-[1px] bg-pink-200 flex-grow"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
+                <div class="md:col-span-2 space-y-4 text-slate-600 leading-relaxed">
+                    <p>
+                        I graduated with a B.S. in Computer Science and Engineering alongside a minor in Philosophy from Sabancı University. Currently, I'm pursuing my M.Sc. in Artificial Intelligence in Italy. This interdisciplinary path fuels my passion for exploring not just how technology works, but how it impacts society and human rights.
+                    </p>
+                    <p>
+                        Whether conducting algorithmic bias audits, analyzing data representations, or designing fair machine learning models, I love solving problems that lie at the intersection of technical excellence and ethical alignment.
+                    </p>
+                    <p>
+                        For my master's thesis, I am working on evaluating and mitigating social bias in multimodal vision-language models such as CLIP.
+                    </p>
+                    <p>
+                        Here are some of the technologies and skills I've been working with:
+                    </p>
+                    <ul class="grid grid-cols-2 gap-2 font-mono text-sm text-slate-700">
+                        <li class="flex items-center gap-2"><span class="text-pink-600">▹</span> Python / C++ </li>
+                        <li class="flex items-center gap-2"><span class="text-pink-600">▹</span> Algorithmic Fairness</li>
+                        <li class="flex items-center gap-2"><span class="text-pink-600">▹</span> Machine &amp; Deep Learning</li>
+                        <li class="flex items-center gap-2"><span class="text-pink-600">▹</span> Bias Evaluation &amp; Mitigation</li>
+                        <li class="flex items-center gap-2"><span class="text-pink-600">▹</span> Multimodal Models (CLIP)</li>
+                        <li class="flex items-center gap-2"><span class="text-pink-600">▹</span> XGBoost / SHAP</li>
+                    </ul>
+                </div>
+                
+                <!-- Profile Image Area -->
+                <div class="flex justify-center md:justify-end">
+                    <div class="relative group max-w-[240px]">
+                        <div class="absolute -inset-2 rounded bg-gradient-to-r from-pink-400 to-rose-400 opacity-30 group-hover:opacity-60 transition-opacity blur-sm"></div>
+                        <!-- Profile Image Container -->
+                        <div class="relative bg-white rounded overflow-hidden aspect-square border border-pink-200 shadow-md">
+                            <img src="IMG_0136.png" alt="Şimal Yücel" class="object-cover w-full h-full grayscale group-hover:grayscale-0 transition-all duration-300">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section (Tüm İş Deneyimleri) -->
+        <section id="experience" class="space-y-8 scroll-mt-24">
+            <div class="flex items-center gap-4">
+                <h2 class="text-2xl font-bold text-slate-950">02. Where I've Worked</h2>
+                <div class="h-[1px] bg-pink-200 flex-grow"></div>
+            </div>
+
+            <div class="space-y-8 max-w-3xl">
+                <!-- AAIH -->
+                <div class="border-l-2 border-pink-500 pl-6 space-y-2">
+                    <div class="flex flex-wrap items-baseline justify-between gap-2">
+                        <h3 class="text-lg font-semibold text-slate-950">Editorial Board Member <span class="text-pink-600">@ <a href="https://www.aaih.sg" target="_blank" class="hover:underline">Alliance for AI &amp; Humanity (AAIH)</a></span></h3>
+                        <!-- TODO: add start month, e.g. "Oct 2026 — Present" -->
+                        <span class="font-mono text-sm text-slate-500">Present</span>
+                    </div>
+                    <p class="text-sm font-medium text-slate-500">AAIH Op-Ed</p>
+                    <ul class="list-disc list-inside text-sm text-slate-600 space-y-1 pl-2">
+                        <li>Contribute monthly opinion pieces exploring the intersection of artificial intelligence, ethics, and society, with a focus on responsible AI and algorithmic fairness.</li>
+                    </ul>
+                </div>
+
+                <!-- MagiClick -->
+                <div class="border-l-2 border-pink-200 hover:border-pink-500 transition-colors pl-6 space-y-2">
+                    <div class="flex flex-wrap items-baseline justify-between gap-2">
+                        <h3 class="text-lg font-semibold text-slate-950">Software Project Manager <span class="text-pink-600">@ MagiClick Digital</span></h3>
+                        <span class="font-mono text-sm text-slate-500">Aug 2024 — Dec 2024</span>
+                    </div>
+                    <p class="text-sm font-medium text-slate-500">Main client: HSBC Mobile Banking App (UK/TR)</p>
+                    <ul class="list-disc list-inside text-sm text-slate-600 space-y-1 pl-2">
+                        <li>Managed the development of the HSBC Mobile Banking App (UK/TR), coordinating UI/UX designers, developers
+and project managers in an Agile environment. Planned and tracked tasks in the company's internal tool and in the
+client's Jira, kept clients updated through regular communication, created wireframes in Figma, and tested
+functionality, usability and performance against client requirements.</li>
+                    
+                    </ul>
+                </div>
+
+                <!-- Learning Assistant -->
+                <div class="border-l-2 border-pink-200 hover:border-pink-500 transition-colors pl-6 space-y-2">
+                    <div class="flex flex-wrap items-baseline justify-between gap-2">
+                        <h3 class="text-lg font-semibold text-slate-950">Learning Assistant <span class="text-pink-600">@ Sabancı University</span></h3>
+                        <span class="font-mono text-sm text-slate-500">Feb 2024 — Jun 2024</span>
+                    </div>
+                    <p class="text-sm font-medium text-slate-500">CS412: Machine Learning</p>
+                    <ul class="list-disc list-inside text-sm text-slate-600 space-y-1 pl-2">
+                        <li>Supported students in CS412 (Machine Learning) through weekly office hours on Zoom.</li>
+                        
+                    </ul>
+                </div>
+
+               
+
+                
+
+                <!-- PURE -->
+                <div class="border-l-2 border-pink-200 hover:border-pink-500 transition-colors pl-6 space-y-2">
+                    <div class="flex flex-wrap items-baseline justify-between gap-2">
+                        <h3 class="text-lg font-semibold text-slate-950">Undergraduate Research Assistant <span class="text-pink-600">@ Sabancı University</span></h3>
+                        <span class="font-mono text-sm text-slate-500">Feb 2024 — Jun 2024</span>
+                    </div>
+                    <p class="text-sm font-medium text-slate-500">PURE (Program for Undergraduate Research)</p>
+                    <ul class="list-disc list-inside text-sm text-slate-600 space-y-1 pl-2">
+                        <li>Developed deep learning computer vision models, including Faster R-CNN, for plant identification in the PlantCLEF
+2024 challenge, as part of a three-person team.</li>
+                        
+                    </ul>
+                </div>
+
+                 <!-- DHBW -->
+                <div class="border-l-2 border-pink-200 hover:border-pink-500 transition-colors pl-6 space-y-2">
+                    <div class="flex flex-wrap items-baseline justify-between gap-2">
+                        <h3 class="text-lg font-semibold text-slate-950">Mixed Reality Intern <span class="text-pink-600">@ DHBW</span></h3>
+                        <span class="font-mono text-sm text-slate-500">Jul 2023 — Sep 2023</span>
+                    </div>
+                    <p class="text-sm font-medium text-slate-500">Germany (Baden-Württemberg)</p>
+                    <ul class="list-disc list-inside text-sm text-slate-600 space-y-1 pl-2">
+                        <li>Independently compared Unity and Unreal Engine for deploying Microsoft HoloLens 2 applications to control a NAO
+robot. Built a digital twin of the robot in Blender for both engines from scratch, and developed a middleware server
+for cross-platform communication in C#, C++ and Python.</li>
+                        
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section (Güncellenmiş AI ve CV Projeleri) -->
+        <section id="projects" class="space-y-8 scroll-mt-24">
+            <div class="flex items-center gap-4">
+                <h2 class="text-2xl font-bold text-slate-950">03. Featured Projects</h2>
+                <div class="h-[1px] bg-pink-200 flex-grow"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                
+                <div class="bg-white/60 border border-pink-100 hover:border-pink-400 transition-all rounded-lg p-6 flex flex-col justify-between shadow-sm">
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-center">
+                            <span class="text-pink-600 font-mono text-xs font-semibold">Featured Portfolio</span>
+                            <div class="flex gap-4">
+                                <a href="https://github.com/simalyucel/Responsible-AI-Portfolio" target="_blank" class="text-slate-400 hover:text-pink-600 transition-colors">
+                                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.579.688.481C19.137 20.162 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-950 hover:text-pink-600 transition-colors">
+                            <a href="https://github.com/simalyucel/Responsible-AI-Portfolio" target="_blank">Responsible AI Portfolio</a>
+                        </h3>
+                        <p class="text-sm text-slate-600">
+                            A curated repository of hands-on experiments, fairness audits, and research focused on detecting and mitigating bias in machine learning models (e.g., German Credit dataset audits using XGBoost and SHAP).
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-2 pt-4 font-mono text-xs text-slate-500">
+                        <span>Python</span><span>Fairness</span><span>XGBoost</span><span>SHAP</span>
+                    </div>
+                </div>
+
+                <!-- Project: NAO Robot Challenge (Purrformance) -->
+                <div class="bg-white/60 border border-pink-100 hover:border-pink-400 transition-all rounded-lg p-6 flex flex-col justify-between shadow-sm">
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-center">
+                            <span class="text-pink-600 font-mono text-xs font-semibold">AI & Robotics</span>
+                            <div class="flex gap-4">
+                                <a href="https://github.com/giosteh/NAORobotChallenge-Purrformance" target="_blank" class="text-slate-400 hover:text-pink-600 transition-colors">
+                                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.579.688.481C19.137 20.162 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-950 hover:text-pink-600 transition-colors">
+                            <a href="https://github.com/giosteh/NAORobotChallenge-Purrformance" target="_blank">NAO Robot Dance Choreography</a>
+                        </h3>
+                        <p class="text-sm text-slate-600">
+                            Co-developed an intelligent dance choreography generator for a simulated NAO robot. The system utilizes the A* Search Algorithm to compute and execute optimal movement sequences. Awarded <strong>1st Place</strong> in the academic class competition.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-2 pt-4 font-mono text-xs text-slate-500">
+                        <span>Python 2.7</span><span>A* Search Algorithm</span><span>Robotics</span><span>NAO</span>
+                    </div>
+                </div>
+
+
+                <div class="bg-white/60 border border-pink-100 hover:border-pink-400 transition-all rounded-lg p-6 flex flex-col justify-between shadow-sm">
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-center">
+                            <span class="text-pink-600 font-mono text-xs font-semibold">Computer Vision</span>
+                            <div class="flex gap-4">
+                                <a href="https://github.com/simalyucel/Image-Processing-and-Computer-Vision/tree/main" target="_blank" class="text-slate-400 hover:text-pink-600 transition-colors">
+                                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.579.688.481C19.137 20.162 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-950 hover:text-pink-600 transition-colors">
+                            <a href="https://github.com/simalyucel/Image-Processing-and-Computer-Vision/tree/main" target="_blank">Coin Segmentation, Detection & Classification</a>
+                        </h3>
+                        <p class="text-sm text-slate-600">
+                            Co-developed a highly precise, traditional Computer Vision pipeline designed for procedural coin segmentation, edge detection, and classification. The system successfully extracts coin locations and classifies denominations based on physical attributes.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-2 pt-4 font-mono text-xs text-slate-500">
+                        <span>Python</span><span>OpenCV</span><span>Image Processing</span><span>Segmentation</span>
+                    </div>
+                </div>
+
+                <div class="bg-white/60 border border-pink-100 hover:border-pink-400 transition-all rounded-lg p-6 flex flex-col justify-between shadow-sm">
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-center">
+                            <span class="text-pink-600 font-mono text-xs font-semibold">Deep Learning & Visual Recognition</span>
+                            <div class="flex gap-4">
+                                <a href="https://github.com/simalyucel/Image-Processing-and-Computer-Vision/tree/main" target="_blank" class="text-slate-400 hover:text-pink-600 transition-colors">
+                                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.579.688.481C19.137 20.162 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-950 hover:text-pink-600 transition-colors">
+                            <a href="https://github.com/simalyucel/Image-Processing-and-Computer-Vision/tree/main" target="_blank">Fine-Grained Aircraft Classification</a>
+                        </h3>
+                        <p class="text-sm text-slate-600">
+                            Co-designed and trained a custom CNN from scratch on the FGVC-Aircraft dataset, conducting systematic ablation studies to evaluate architectural components. Performed transfer learning and hyperparameter optimization using a pretrained ResNet-18 backbone.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-2 pt-4 font-mono text-xs text-slate-500">
+                        <span>Python</span><span>PyTorch</span><span>CNNs</span><span>Transfer Learning</span><span>ResNet-18</span>
+                    </div>
+                </div>
+
+                <div class="bg-white/60 border border-pink-100 hover:border-pink-400 transition-all rounded-lg p-6 flex flex-col justify-between shadow-sm">
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-center">
+                            <span class="text-pink-600 font-mono text-xs font-semibold">Mobile App</span>
+                            <div class="flex gap-4">
+                                <a href="https://github.com/selinceydeli/Personalized_Music_Analysis_and_Recommendation_System" target="_blank" class="text-slate-400 hover:text-pink-600 transition-colors">
+                                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.579.688.481C19.137 20.162 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-950 hover:text-pink-600 transition-colors">
+                            <a href="https://github.com/selinceydeli/Personalized_Music_Analysis_and_Recommendation_System" target="_blank">Personalized Music Recommendation System</a>
+                        </h3>
+                        <p class="text-sm text-slate-600">
+                            Contributed to the frontend mobile application development of a personalized music analysis and recommendation platform. Developed intuitive interfaces using Swift and seamlessly integrated backend API endpoints for customized user experiences.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-2 pt-4 font-mono text-xs text-slate-500">
+                        <span>Swift</span><span>iOS / Mobile</span><span>API Integration</span><span>Recommendation Systems</span>
+                    </div>
+                </div>
+
+                <div class="bg-white/60 border border-pink-100 hover:border-pink-400 transition-all rounded-lg p-6 flex flex-col justify-between shadow-sm">
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-center">
+                            <span class="text-pink-600 font-mono text-xs font-semibold">Mixed Reality & Robotics</span>
+                            <div class="flex gap-4">
+                                <a href="https://github.com/simalyucel/Comparison-of-Unity-and-Unreal-Game-Engines-for-Mixed-Reality/tree/main" target="_blank" class="text-slate-400 hover:text-pink-600 transition-colors">
+                                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.579.688.481C19.137 20.162 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-950 hover:text-pink-600 transition-colors">
+                            <a href="https://github.com/simalyucel/Comparison-of-Unity-and-Unreal-Game-Engines-for-Mixed-Reality/tree/main" target="_blank">Mixed Reality NAO Robot Digital Twin</a>
+                        </h3>
+                        <p class="text-sm text-slate-600">
+                            Assessed and compared Unity and Unreal Engine capabilities for creating real-time 3D digital twins of the NAO Robot operated via Microsoft HoloLens 2. Implemented a client-server communication architecture using custom C#, C++, and Python middleware.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-2 pt-4 font-mono text-xs text-slate-500">
+                        <span>Unity</span><span>Unreal Engine</span><span>HoloLens 2</span><span>C# / C++</span><span>Python</span><span>Blender</span>
+                    </div>
+                </div>
+
+                <!-- Project 5: PURE - Plant Identification Faster R-CNN -->
+                <div class="bg-white/60 border border-pink-100 hover:border-pink-400 transition-all rounded-lg p-6 flex flex-col justify-between shadow-sm">
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-center">
+                            <span class="text-pink-600 font-mono text-xs font-semibold">Undergraduate Research (PURE)</span>
+                            <div class="flex gap-4">
+                                <a href="https://github.com/aycaaktas/PlantIdentificationFasterR-CNN" target="_blank" class="text-slate-400 hover:text-pink-600 transition-colors">
+                                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.579.688.481C19.137 20.162 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-950 hover:text-pink-600 transition-colors">
+                            <a href="https://github.com/aycaaktas/PlantIdentificationFasterR-CNN" target="_blank">Plant Identification with Faster R-CNN</a>
+                        </h3>
+                        <p class="text-sm text-slate-600">
+                            Developed and evaluated Computer Vision models using deep neural networks (Faster R-CNN) for the PlantCLEF 2024 identification challenge. Collaborated within a research team to train models on specialized plant image datasets.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-2 pt-4 font-mono text-xs text-slate-500">
+                        <span>Python</span><span>Deep Learning</span><span>Faster R-CNN</span><span>Computer Vision</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Blog / Medium Section -->
+        <section id="blog" class="space-y-8 scroll-mt-24">
+            <div class="flex items-center gap-4">
+                <h2 class="text-2xl font-bold text-slate-950">04. Articles & Thoughts</h2>
+                <div class="h-[1px] bg-pink-200 flex-grow"></div>
+            </div>
+        
+            <div class="bg-white/60 border border-pink-100 hover:border-pink-400 transition-all rounded-lg p-6 flex flex-col justify-between shadow-sm max-w-3xl">
+                <div class="space-y-4">
+                    <div class="flex justify-between items-center">
+                        <span class="text-pink-600 font-mono text-xs font-semibold">Writing</span>
+                        <a href="https://medium.com/@simaloscar" target="_blank" class="text-slate-400 hover:text-pink-600 transition-colors">
+                            <!-- Medium İkonu -->
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 1043.63 592.71"><path d="M588.67 296.36c0 163.67-131.78 296.35-294.33 296.35S0 460 0 296.36 131.78 0 294.34 0s294.33 132.69 294.33 296.36M911.56 296.36c0 154.06-65.89 279-147.17 279s-147.17-124.94-147.17-279 65.88-279 147.16-279 147.17 124.9 147.17 279M1043.63 296.36c0 138-23.17 249.94-51.76 249.94s-51.75-111.91-51.75-249.94 23.17-249.94 51.75-249.94 51.76 111.9 51.76 249.94"></path></svg>
+                        </a>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-950 hover:text-pink-600 transition-colors">
+                        <a href="https://medium.com/@simaloscar" target="_blank">Read My Articles on Medium</a>
+                    </h3>
+                    <p class="text-sm text-slate-600">
+                        I write about AI Ethics, Trustworthy AI, Philosophy, and technology. You can read my monthly opinion pieces on <a href="https://www.aaih.sg" target="_blank" class="text-pink-600 hover:underline">AAIH Op-Ed</a>, and my thoughts, research summaries, and reflections on my Medium profile.
+                    </p>
+                </div>
+                <div class="pt-6">
+                    <a href="https://medium.com/@simaloscar" target="_blank" class="px-6 py-2 border border-pink-500 text-pink-600 hover:bg-pink-100 rounded font-mono text-sm tracking-wide transition-all inline-block shadow-sm">
+                        Visit Medium Profile ↗
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="text-center max-w-xl mx-auto py-10 space-y-6 scroll-mt-24">
+            <p class="font-mono text-pink-600 font-semibold text-sm">05. What's Next?</p>
+            <h2 class="text-4xl font-bold text-slate-950">Get In Touch</h2>
+            <p class="text-slate-600">
+                I am currently looking for research opportunities, internships, or collaborations in AI Ethics, Fairness, and Trustworthy AI. My inbox is always open!
+            </p>
+            <div class="pt-4">
+                <a href="mailto:simal.yucel@studio.unibo.it" class="px-8 py-4 bg-pink-600 text-white hover:bg-pink-700 rounded font-mono tracking-wide transition-all inline-block shadow-md shadow-pink-200">
+                    Say Hello
+                </a>
+            </div>
+            
+            <!-- LinkedIn Quick Link -->
+            <div class="pt-2">
+                <a href="https://www.linkedin.com/in/simal-yucel-5a7257262/" target="_blank" class="text-sm font-mono text-slate-500 hover:text-pink-600 transition-colors">
+                    Or connect with me on LinkedIn ↗
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="text-center py-8 border-t border-pink-100 text-xs font-mono text-slate-500">
+        <p>Designed & Built by Şimal Yücel</p>
+        <p class="mt-1">© 2026</p>
+    </footer>
+
+</body>
+</html>
